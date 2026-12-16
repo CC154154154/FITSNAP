@@ -1,0 +1,6 @@
+{
+  "name": "FITSNAP — 模特穿搭預覽實驗室",
+  "description": "個人身形虛擬試穿、雙人 Dress Code 同框預覽、衣櫃單品快速替換與約會景點穿搭適配實驗室。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

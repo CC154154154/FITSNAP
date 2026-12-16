@@ -1,0 +1,635 @@
+<!DOCTYPE html><html lang="zh-Hant"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FITSNAP — 模特穿搭預覽主頁</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="dd204f82d46b6eb4===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#C23878',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#FFD6EA',
+        'light-on-primary-container': '#591336',
+        'light-secondary': '#7A5E00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFF0B3',
+        'light-on-secondary-container': '#4A3800',
+        'light-tertiary': '#2B5D9E',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#D8ECFF',
+        'light-on-tertiary-container': '#12325E',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF5FA',
+        'light-on-background': '#3A2B45',
+        'light-surface': '#FFF5FA',
+        'light-surface-dim': '#F7E3EF',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EAF4FF',
+        'light-surface-container': '#FFEBF5',
+        'light-surface-container-high': '#EAE8FF',
+        'light-surface-container-highest': '#FFF7D9',
+        'light-on-surface': '#3A2B45',
+        'light-surface-variant': '#FFEBF5',
+        'light-on-surface-variant': '#6B587A',
+        'light-outline': '#997FA8',
+        'light-outline-variant': '#F3D5E8',
+        'light-inverse-surface': '#3A2B45',
+        'light-inverse-on-surface': '#FFF5FA',
+        'light-inverse-primary': '#FF99CC',
+        'dark-primary': '#FF469D',
+        'dark-on-primary': '#1A000E',
+        'dark-primary-container': '#FF83B3',
+        'dark-on-primary-container': '#3E001F',
+        'dark-secondary': '#FDE400',
+        'dark-on-secondary': '#201C00',
+        'dark-secondary-container': '#FDE400',
+        'dark-on-secondary-container': '#201C00',
+        'dark-tertiary': '#00DAF3',
+        'dark-on-tertiary': '#002C32',
+        'dark-tertiary-container': '#009FB2',
+        'dark-on-tertiary-container': '#001F24',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#12131A',
+        'dark-on-background': '#E3E1EB',
+        'dark-surface': '#12131A',
+        'dark-surface-dim': '#12131A',
+        'dark-surface-bright': '#383940',
+        'dark-surface-container-lowest': '#171821',
+        'dark-surface-container-low': '#1E1F2A',
+        'dark-surface-container': '#252734',
+        'dark-surface-container-high': '#2E303F',
+        'dark-surface-container-highest': '#373A4B',
+        'dark-on-surface': '#E3E1EB',
+        'dark-surface-variant': '#2E303F',
+        'dark-on-surface-variant': '#C6C5CF',
+        'dark-outline': '#909099',
+        'dark-outline-variant': '#353748',
+        'dark-inverse-surface': '#E3E1EB',
+        'dark-inverse-on-surface': '#1A1B22',
+        'dark-inverse-primary': '#B40066',
+      },
+      borderRadius: {
+        'sm': '12px',
+        'DEFAULT': '16px',
+        'md': '20px',
+        'lg': '24px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Instrument Sans"', 'sans-serif'],
+        'headline': ['"Instrument Sans"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Alata"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-lg-mobile': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;family=Instrument+Sans:wght@500;600;700&amp;family=Noto+Sans+TC:wght@400;500;700&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    .pop-btn-primary {
+      box-shadow: 0 4px 0 0 #8C1F52;
+    }
+    .pop-btn-primary:active {
+      transform: translateY(2px);
+      box-shadow: 0 2px 0 0 #8C1F52;
+    }
+    .pop-btn-soft {
+      box-shadow: 0 3px 0 0 #EBC6DF;
+    }
+    .pop-btn-soft:active {
+      transform: translateY(2px);
+      box-shadow: 0 1px 0 0 #EBC6DF;
+    }
+    .pop-btn-yellow {
+      box-shadow: 0 3px 0 0 #DFC66B;
+    }
+    .pop-btn-blue {
+      box-shadow: 0 3px 0 0 #B5D5F5;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+
+  <div class="min-h-screen flex flex-col bg-gradient-to-br from-light-surface via-light-surface-container-low to-light-surface-container-highest">
+    <!-- Top App Header -->
+    <header class="sticky top-0 z-20 bg-light-surface-container-lowest/85 backdrop-blur-md border-b border-light-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <svg class="w-6 h-6 text-light-primary shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12 2L14.2 8.8L21 11L14.2 13.2L12 20L9.8 13.2L3 11L9.8 8.8L12 2Z"></path>
+          <circle cx="19" cy="5" r="2" class="text-light-tertiary" fill="currentColor"></circle>
+        </svg>
+        <span class="font-display text-headline-md text-light-on-surface tracking-tight" data-design-text-token="headline-md">FITSNAP</span>
+        <span class="shrink-0 px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-mono text-mono-sm -rotate-3 pop-btn-yellow" data-design-text-token="mono-sm">LAB</span>
+      </div>
+
+      <!-- Profile Switcher Pill -->
+      <button id="profile-switch-btn" data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-low pop-btn-soft transition-all duration-state-change ease-state-change">
+        <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">accessibility_new</span>
+        <span id="profile-label" class="font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">梨形身形・163cm</span>
+        <span class="material-symbols-outlined text-body-md text-light-on-surface-variant" aria-hidden="true">expand_more</span>
+      </button>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin pt-gutter-md pb-24 flex flex-col gap-gutter-md">
+
+      <!-- Date Spot Context Card -->
+      <section aria-label="約會景點穿搭情境" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm min-w-0">
+            <div class="w-9 h-9 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center shrink-0 pop-btn-yellow">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">location_on</span>
+            </div>
+            <div class="flex flex-col min-w-0">
+              <div class="flex items-center gap-gutter-xs">
+                <h1 id="spot-name" class="font-headline text-title-md text-light-on-surface text-balance" data-design-text-token="title-md">大稻埕河岸咖啡</h1>
+                <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-mono text-mono-sm tabular-nums shrink-0" data-design-text-token="mono-sm">96% 很可以</span>
+              </div>
+              <p id="spot-meta" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">24°C 微風・鬆弛感拉滿</p>
+            </div>
+          </div>
+
+          <button id="spot-switch-btn" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" type="button" class="shrink-0 inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-low pop-btn-soft transition-all duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-body-md text-light-tertiary" aria-hidden="true">swap_horiz</span>
+            <span class="font-label text-body-sm" data-design-text-token="body-sm">換點去</span>
+          </button>
+        </div>
+
+        <!-- Weather & Outfit Alert Strip -->
+        <div id="weather-alert-bar" class="rounded-md bg-light-surface-container px-gutter-sm py-gutter-xs flex items-center gap-gutter-xs">
+          <span class="material-symbols-outlined text-body-md text-light-primary shrink-0" aria-hidden="true">wb_twilight</span>
+          <p id="weather-alert-text" class="font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">體感 22°C・傍晚河岸降溫 5°C，外搭西外剛剛好</p>
+        </div>
+      </section>
+
+      <!-- Split Studio + Quick Swap Rail -->
+      <section aria-label="虛擬模特試穿區" class="grid grid-cols-12 gap-gutter-md items-stretch">
+
+        <!-- Left 8 Cols: Virtual Model Stage -->
+        <div class="col-span-8 rounded-lg bg-light-surface-container-low border border-light-outline-variant overflow-hidden flex flex-col justify-between relative">
+          <!-- Top Stage Badge & Mode Switch -->
+          <div class="absolute top-gutter-sm left-gutter-sm right-gutter-sm z-10 flex items-center justify-between gap-gutter-xs">
+            <div class="inline-flex items-center p-0.5 rounded-full bg-light-surface-container-lowest/95 border border-light-outline-variant shadow-sm">
+              <button id="mode-solo-btn" type="button" aria-pressed="true" class="px-gutter-sm py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-mono-sm transition-colors duration-state-change ease-state-change">單人</button>
+              <button id="mode-duo-btn" type="button" aria-pressed="false" class="px-gutter-sm py-0.5 rounded-full text-light-on-surface-variant font-label text-mono-sm transition-colors duration-state-change ease-state-change">雙人同框</button>
+            </div>
+            <button id="rotate-model-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="切換模特角度" class="w-8 h-8 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface flex items-center justify-center hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">360</span>
+            </button>
+          </div>
+
+          <!-- Solo Model Full-Body Render -->
+          <div id="stage-solo-view" class="w-full h-96 bg-light-surface-container-low overflow-hidden relative">
+            <img id="model-preview-img" src="https://lh3.googleusercontent.com/aida/ALJJyrBKHh5DCJYvP2Ko8f3eyjpAupeE1dk9yTjjtHzGHrd_5I-BtKc-Uzchv19HZ-NGgNPbvYYzByKkeKkpkyGRhhXYWTY-bGJj5c1bkbcaulhKy9RGITnCa1b8sN1UouH4_mDM687-yb0K8QnK8kwoMuX--umPdyYdkLyvRMtcYuNzgV6C7ZFJyfwXAWmF9eS7_GaOb9b4SK42FEWBkmUCDjte3E7hpO29NPLFrlrYYnO-YlK-Olq_SziKA-Zg" alt="個人身形虛擬模特實穿炭灰廓形西外與降落傘褲" class="w-full h-full object-cover object-top transition-opacity duration-state-change ease-state-change" data-stitch-original-src="1507b207d979ba1d===../../images/model_tryon_look1.jpg">
+            <span id="model-height-badge" class="absolute bottom-gutter-sm left-gutter-sm px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest/90 border border-light-outline-variant font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">163 cm・50kg・梨形</span>
+          </div>
+
+          <!-- Duo Dress Code Side-by-Side Render (Hidden by default) -->
+          <div id="stage-duo-view" class="hidden w-full h-96 bg-light-surface-container-low p-gutter-xs pt-12 grid grid-cols-2 gap-gutter-xs">
+            <div class="relative rounded-md overflow-hidden bg-light-surface-container h-full">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBKHh5DCJYvP2Ko8f3eyjpAupeE1dk9yTjjtHzGHrd_5I-BtKc-Uzchv19HZ-NGgNPbvYYzByKkeKkpkyGRhhXYWTY-bGJj5c1bkbcaulhKy9RGITnCa1b8sN1UouH4_mDM687-yb0K8QnK8kwoMuX--umPdyYdkLyvRMtcYuNzgV6C7ZFJyfwXAWmF9eS7_GaOb9b4SK42FEWBkmUCDjte3E7hpO29NPLFrlrYYnO-YlK-Olq_SziKA-Zg" alt="你的穿搭預覽" class="w-full h-full object-cover object-top" data-stitch-original-src="1507b207d979ba1d===../../images/model_tryon_look1.jpg">
+              <span id="duo-self-badge" class="absolute bottom-gutter-xs left-gutter-xs px-gutter-sm py-0.5 rounded-full bg-light-surface-container-lowest/90 font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">你・163cm</span>
+            </div>
+            <div class="relative rounded-md overflow-hidden bg-light-surface-container h-full">
+              <img id="duo-partner-img" src="https://lh3.googleusercontent.com/aida/ALJJyrCWJObrYlDxi7q_zFUx0pAgHFeuYTUbRn_1MceA9wBTJczC66FkMQ29zw0Ms5x6n2O6ytUWvb-6KCXZuPcMUvsrAK2w2SZBO9SRxmzD_2Xq-IIxsRnuIREhlSHjCy2fMljtA9WJ6SpO2gGgG2HVS6brjlUGXPgJbHR5uXEG68kLPEDR4WDjaytxqpP2GhWc1IzhiGBCWP58rlQoBxhCycZ5G4hJawRo2yUhCvbozWzabar_k-HlAqU-7VMY1g" alt="夥伴 Dress Code 穿搭預覽" class="w-full h-full object-cover object-top" data-stitch-original-src="d989cc777194391e===../../images/community_look_kai.jpg">
+              <span id="duo-partner-badge" class="absolute bottom-gutter-xs left-gutter-xs px-gutter-sm py-0.5 rounded-full bg-light-secondary-container/95 font-mono text-mono-sm text-light-on-secondary-container tabular-nums" data-design-text-token="mono-sm">另一半・176cm</span>
+            </div>
+          </div>
+
+          <!-- Bottom Stage Control Bar -->
+          <div class="bg-light-surface-container-lowest border-t border-light-outline-variant px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-xs">
+            <span id="look-code" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">OOTD #04</span>
+            <button id="open-body-tune-btn" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container pop-btn-blue transition-all duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-body-md text-light-tertiary" aria-hidden="true">straighten</span>
+              <span class="font-label text-body-sm" data-design-text-token="body-sm">身形與身高</span>
+            </button>
+            <button id="duo-partner-btn" type="button" class="hidden inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container border border-light-secondary font-label text-body-sm pop-btn-yellow transition-all duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">group</span>
+              <span id="duo-partner-btn-text" data-design-text-token="body-sm">換夥伴：另一半</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Right 4 Cols: Quick Swap Item Rail -->
+        <div class="col-span-4 flex flex-col gap-gutter-sm justify-between" aria-label="穿搭單品插槽">
+          <!-- Slot 1: Top -->
+          <button type="button" data-slot="上衣" data-item="炭灰廓形西外" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="slot-card w-full rounded-md bg-light-surface-container-lowest border border-light-primary p-gutter-xs flex flex-col gap-gutter-xs text-left transition-colors duration-state-change ease-state-change">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAHmJYZRX2IByj-C-ue1HWeVLMijCMD8OP8SYQ72osBw5UilFub9mMdnhst5Br1M7pFj2fzNgmdaJP2FA9ibTFZ9D_kimdi6Eep1R0d9i13G7OeyMEK_veJyNn5uKsDOT4AwErz1PEOsIVOOdjVQinO4oRuAc3vCKf7IFL6kOf2EJ2kF2h0UCBk3sOGnveFGp6QIkOmE8wUEkHFRKzxtJtY3JzhJV5F-HLDgJTv1gkYLsAXaNNf48x876v6pj9m" alt="炭灰廓形西外" class="w-full h-14 object-cover rounded-sm bg-light-surface-container" data-stitch-original-src="d970353fae9c21f5===../../images/item_blazer_charcoal.jpg">
+            <div class="flex flex-col">
+              <span class="font-label text-body-sm text-light-primary" data-design-text-token="body-sm">上衣</span>
+              <span class="font-body text-body-sm text-light-on-surface leading-tight" data-design-text-token="body-sm">炭灰西外</span>
+            </div>
+          </button>
+
+          <!-- Slot 2: Bottom -->
+          <button type="button" data-slot="下身" data-item="橄欖降落傘褲" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="slot-card w-full rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-xs flex flex-col gap-gutter-xs text-left hover:border-light-primary transition-colors duration-state-change ease-state-change">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBl4KMxoFR55X9ltGh_lFiHkRde2EMZdYHcro16MlJBsdXVTUF2YEaG8Jl4juM8-gotfUPrwF9j62U4knNFTrushn1658mA4q_WCSARopIg0ph7u_xPJfj5qRydSY9g2R8PC6dBPY5aVKR9mpBalt5qapoP7fGakY_SS8XT_hqhAF6Yah6iCqugdQ9Em6XhsnlZjpZcIwnHOGUbVoHAxyC_BmPxPDv2G-pT-bCfXj5przXGnSLntJe2nJAknJys" alt="橄欖降落傘褲" class="w-full h-14 object-cover rounded-sm bg-light-surface-container" data-stitch-original-src="4df786ead3a22aed===../../images/item_parachute_pants.jpg">
+            <div class="flex flex-col">
+              <span class="font-label text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">下身</span>
+              <span class="font-body text-body-sm text-light-on-surface leading-tight" data-design-text-token="body-sm">降落傘褲</span>
+            </div>
+          </button>
+
+          <!-- Slot 3: Accessories -->
+          <button type="button" data-slot="飾品" data-item="銀色層次鎖骨鍊" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="slot-card w-full rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-xs flex flex-col gap-gutter-xs text-left hover:border-light-primary transition-colors duration-state-change ease-state-change">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBJgIuLC9Vp6YSowQIoJ8UAVXcg95fPq_bup-7bF1yXhzsWRT3BYc7yWOqho7bTP78y87rYXBYf95F_nVQRfgx86VOp-pIW3F22XcEw-RB-tRMlz6pzwDxDrlKaKA-lFxXmFYJcceB5-xOJLMxQtAt0cZ9j1y-BVe0z_xaclAwnldywNpUFV5yLCt902I1jw9Ae_eLzGZ4-i_3M9ifVTS-9zp5mbOYV1IZOEP0NmUaQQtLtLBtu_fdGalKzFaWV" alt="銀色層次鎖骨鍊" class="w-full h-14 object-cover rounded-sm bg-light-surface-container" data-stitch-original-src="556a9d960d8c7536===../../images/item_silver_necklace.jpg">
+            <div class="flex flex-col">
+              <span class="font-label text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">飾品</span>
+              <span class="font-body text-body-sm text-light-on-surface leading-tight" data-design-text-token="body-sm">銀鎖骨鍊</span>
+            </div>
+          </button>
+
+          <!-- Slot 4: Shoes -->
+          <button type="button" data-slot="鞋履" data-item="厚底黑樂福鞋" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="slot-card w-full rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-xs flex flex-col gap-gutter-xs text-left hover:border-light-primary transition-colors duration-state-change ease-state-change">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBNtFz31OU50nDdpFsE5qziHU8dh8KZWMD4fuh77i3v9ii6JsoyLIcs4ZM7laIl6FlGokzgZusOUAiiYy-rJ_GyVMeAc_YvpqnCelMeP-1CosQir9P00g7Sl_Q2aryo9uXoEE58CzNyO3D3SuwVDAOZGdaaIh7Mzrar9cfwATS_nqcIvqd3CjhMmZ8X5NKVEb-bSJktE4a58XWwPuCipf0LXCtqdqDbytjAU05SxlPEPdU-n4N-UorID8K4fA" alt="厚底黑樂福鞋" class="w-full h-14 object-cover rounded-sm bg-light-surface-container" data-stitch-original-src="9e71b22d41592128===../../images/item_chunky_loafers.jpg">
+            <div class="flex flex-col">
+              <span class="font-label text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">鞋履</span>
+              <span class="font-body text-body-sm text-light-on-surface leading-tight" data-design-text-token="body-sm">厚底樂福</span>
+            </div>
+          </button>
+        </div>
+      </section>
+
+      <!-- Wardrobe & Accessories Quick Filter Chips -->
+      <section aria-label="衣櫃分類快速切換" class="flex items-center gap-gutter-sm overflow-x-auto py-gutter-xs pb-gutter-sm">
+        <button data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" aria-pressed="true" type="button" class="cat-chip shrink-0 inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container border border-light-secondary font-label text-body-sm pop-btn-yellow transition-all duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">auto_awesome</span>
+          <span data-design-text-token="body-sm">全部戰袍</span>
+        </button>
+        <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" aria-pressed="false" type="button" class="cat-chip shrink-0 inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-body-sm hover:bg-light-surface-container-low pop-btn-soft transition-all duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-body-md text-light-primary" aria-hidden="true">checkroom</span>
+          <span data-design-text-token="body-sm">本命衣櫃</span>
+        </button>
+        <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" aria-pressed="false" type="button" class="cat-chip shrink-0 inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-body-sm hover:bg-light-surface-container-low pop-btn-soft transition-all duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-body-md text-light-tertiary" aria-hidden="true">diamond</span>
+          <span data-design-text-token="body-sm">飾品盒</span>
+        </button>
+        <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" aria-pressed="false" type="button" class="cat-chip shrink-0 inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-body-sm hover:bg-light-surface-container-low pop-btn-soft transition-all duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-body-md text-light-primary" aria-hidden="true">shopping_bag</span>
+          <span data-design-text-token="body-sm">鞋包配件</span>
+        </button>
+      </section>
+
+      <!-- Primary Action Row -->
+      <section aria-label="穿搭操作" class="grid grid-cols-2 gap-gutter-md">
+        <button id="shuffle-look-btn" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-light-surface-container-lowest text-light-on-surface border-2 border-dashed border-light-primary/50 hover:bg-light-surface-container-low pop-btn-soft transition-all duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">casino</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">隨機抽戰袍</span>
+        </button>
+
+        <button id="save-look-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-light-primary text-light-on-primary pop-btn-primary transition-all duration-state-change ease-state-change">
+          <span id="save-look-icon" class="material-symbols-outlined text-title-md" aria-hidden="true">auto_awesome</span>
+          <span id="save-look-text" class="font-label text-label-lg" data-design-text-token="label-lg">鎖死這套</span>
+        </button>
+      </section>
+
+    </main>
+
+    <!-- Body Tune Modal / Bottom Sheet (Hidden by default) -->
+    <div id="body-tune-sheet" class="hidden fixed inset-0 z-40 bg-light-on-surface/40 flex items-end justify-center">
+      <div class="w-full max-w-md rounded-t-xl bg-light-surface-container-lowest border-t border-light-outline-variant p-gutter-xl flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">個人身形與身高設定</h2>
+          <button id="close-body-tune-btn" type="button" aria-label="關閉視窗" class="w-8 h-8 rounded-full bg-light-surface-container-low text-light-on-surface flex items-center justify-center pop-btn-blue">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <!-- Height & Weight Sliders -->
+        <div class="grid grid-cols-2 gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <label for="height-range" class="font-label text-body-sm text-light-on-surface" data-design-text-token="body-sm">身高</label>
+              <span id="sheet-height-val" class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">163 cm</span>
+            </div>
+            <input id="height-range" type="range" min="145" max="190" value="163" class="w-full accent-light-primary">
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <label for="weight-range" class="font-label text-body-sm text-light-on-surface" data-design-text-token="body-sm">體重</label>
+              <span id="sheet-weight-val" class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">50 kg</span>
+            </div>
+            <input id="weight-range" type="range" min="40" max="95" value="50" class="w-full accent-light-primary">
+          </div>
+        </div>
+
+        <!-- Body Shape Selector (梨形 / 沙漏形 / 矩形 / 蘋果形 / 倒三角) -->
+        <div class="flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">身形分類</span>
+          <div class="flex flex-wrap gap-gutter-sm">
+            <button type="button" data-shape="梨形" data-tip="梨形推薦：降落傘褲、A字下身修飾臀腿，短版上衣拉高腰線" class="shape-btn inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container border border-light-secondary font-label text-body-sm pop-btn-yellow">梨形</button>
+            <button type="button" data-shape="沙漏形" data-tip="沙漏形推薦：收腰針織或短版外搭，突顯自然腰臀曲線" class="shape-btn inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-label text-body-sm pop-btn-soft">沙漏形</button>
+            <button type="button" data-shape="矩形" data-tip="矩形推薦：廓形西外＋寬版丹寧，利用層次與腰帶營造比例" class="shape-btn inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-label text-body-sm pop-btn-soft">矩形</button>
+            <button type="button" data-shape="蘋果形" data-tip="蘋果形推薦：V領針織背心＋垂墜直筒褲，延伸頸部與腿部線條" class="shape-btn inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-label text-body-sm pop-btn-soft">蘋果形</button>
+            <button type="button" data-shape="倒三角" data-tip="倒三角推薦：落肩寬鬆上衣搭降落傘褲，平衡上下身視覺份量" class="shape-btn inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-label text-body-sm pop-btn-soft">倒三角</button>
+          </div>
+        </div>
+
+        <!-- Body Fit / Proportion -->
+        <div class="flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">肩腿比例偏好</span>
+          <div class="grid grid-cols-3 gap-gutter-sm">
+            <button type="button" data-fit="修身" class="fit-btn px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-label text-body-sm pop-btn-soft">修身顯高</button>
+            <button type="button" data-fit="標準" class="fit-btn px-gutter-md py-gutter-sm rounded-full bg-light-secondary-container text-light-on-secondary-container border border-light-secondary font-label text-body-sm pop-btn-yellow">標準比例</button>
+            <button type="button" data-fit="微寬鬆" class="fit-btn px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-label text-body-sm pop-btn-soft">微寬鬆遮肉</button>
+          </div>
+        </div>
+
+        <!-- Live Body Styling Tip -->
+        <p id="body-tip-box" class="rounded-md bg-light-surface-container px-gutter-md py-gutter-sm font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">梨形推薦：降落傘褲、A字下身修飾臀腿，短版上衣拉高腰線</p>
+
+        <button id="apply-body-tune-btn" type="button" class="w-full py-gutter-md rounded-full bg-light-primary text-light-on-primary font-label text-label-lg pop-btn-primary">
+          <span data-design-text-token="label-lg">套用身形與身高</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Bottom Navigation Bar -->
+    <nav aria-label="主要導覽" class="fixed bottom-0 inset-x-0 z-30 bg-light-surface-container-lowest/90 backdrop-blur-md border-t border-light-outline-variant px-gutter-md py-gutter-sm">
+      <ul class="grid grid-cols-4 gap-gutter-xs items-center">
+        <li>
+          <a href="../model-try-on-home/ModelTryOnHome.html" class="flex flex-col items-center gap-gutter-xs py-gutter-xs px-gutter-sm rounded-full bg-light-primary-container text-light-on-primary-container">
+            <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">checkroom</span>
+            <span class="font-label text-body-sm" data-design-text-token="body-sm">今日戰袍</span>
+          </a>
+        </li>
+        <li>
+          <a href="../wardrobe-closet/WardrobeCloset.html" class="flex flex-col items-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant hover:text-light-on-surface">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">dry_cleaning</span>
+            <span class="font-label text-body-sm" data-design-text-token="body-sm">我的衣櫃</span>
+          </a>
+        </li>
+        <li>
+          <a href="../date-spot-planner/DateSpotPlanner.html" class="flex flex-col items-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant hover:text-light-on-surface">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">location_on</span>
+            <span class="font-label text-body-sm" data-design-text-token="body-sm">約會踩點</span>
+          </a>
+        </li>
+        <li>
+          <a href="../community-lookbook/CommunityLookbook.html" class="flex flex-col items-center gap-gutter-xs py-gutter-xs text-light-on-surface-variant hover:text-light-on-surface">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">person</span>
+            <span class="font-label text-body-sm" data-design-text-token="body-sm">靈感廣場</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+
+  <script data-stitch-original-script="d989cc777194391e===../../images/community_look_kai.jpg|||7d4adf7cd4caa86a===../../images/community_look_momo.jpg|||d989cc777194391e===../../images/community_look_kai.jpg">
+    (function () {
+      const profiles = [
+        { label: '梨形身形・163cm', height: 163, weight: 50, shape: '梨形', fit: '標準' },
+        { label: '沙漏形・168cm', height: 168, weight: 53, shape: '沙漏形', fit: '修身' },
+        { label: '矩形身形・176cm', height: 176, weight: 64, shape: '矩形', fit: '微寬鬆' },
+        { label: '蘋果形・158cm', height: 158, weight: 52, shape: '蘋果形', fit: '標準' },
+        { label: '倒三角・172cm', height: 172, weight: 58, shape: '倒三角', fit: '微寬鬆' }
+      ];
+      let profileIdx = 0;
+
+      const spots = [
+        { name: '大稻埕河岸咖啡', meta: '24°C 微風・鬆弛層次', alert: '體感 22°C・傍晚河岸降溫 5°C，外搭西外剛剛好' },
+        { name: '華山看展・午後', meta: '22°C 室內・藝術廓形', alert: '室內冷氣 21°C・展間久站，厚底樂福好走又增高' },
+        { name: '信義區頂樓餐酒館', meta: '20°C 夜晚・俐落銀飾', alert: '夜間露台 19°C・微涼有風，外搭＋銀飾最出片' }
+      ];
+      let spotIdx = 0;
+
+      const profileBtn = document.getElementById('profile-switch-btn');
+      const profileLabel = document.getElementById('profile-label');
+      const modelBadge = document.getElementById('model-height-badge');
+      const spotBtn = document.getElementById('spot-switch-btn');
+      const spotName = document.getElementById('spot-name');
+      const spotMeta = document.getElementById('spot-meta');
+      const weatherAlertText = document.getElementById('weather-alert-text');
+
+      const sheet = document.getElementById('body-tune-sheet');
+      const openSheetBtn = document.getElementById('open-body-tune-btn');
+      const closeSheetBtn = document.getElementById('close-body-tune-btn');
+      const applySheetBtn = document.getElementById('apply-body-tune-btn');
+      const heightRange = document.getElementById('height-range');
+      const weightRange = document.getElementById('weight-range');
+      const sheetHeightVal = document.getElementById('sheet-height-val');
+      const sheetWeightVal = document.getElementById('sheet-weight-val');
+      const shapeBtns = document.querySelectorAll('.shape-btn');
+      const fitBtns = document.querySelectorAll('.fit-btn');
+      const bodyTipBox = document.getElementById('body-tip-box');
+      let currentShape = '梨形';
+      let currentFit = '標準';
+
+      profileBtn.addEventListener('click', () => {
+        profileIdx = (profileIdx + 1) % profiles.length;
+        const p = profiles[profileIdx];
+        profileLabel.textContent = p.label;
+        modelBadge.textContent = `${p.height} cm・${p.weight}kg・${p.shape}`;
+        heightRange.value = p.height;
+        weightRange.value = p.weight;
+        sheetHeightVal.textContent = `${p.height} cm`;
+        sheetWeightVal.textContent = `${p.weight} kg`;
+        currentShape = p.shape;
+        currentFit = p.fit;
+      });
+
+      spotBtn.addEventListener('click', () => {
+        spotIdx = (spotIdx + 1) % spots.length;
+        spotName.textContent = spots[spotIdx].name;
+        spotMeta.textContent = spots[spotIdx].meta;
+        if (weatherAlertText) weatherAlertText.textContent = spots[spotIdx].alert;
+      });
+
+      const slotCards = document.querySelectorAll('.slot-card');
+      slotCards.forEach((card) => {
+        card.addEventListener('click', () => {
+          slotCards.forEach((c) => {
+            c.classList.remove('border-light-primary');
+            c.classList.add('border-light-outline-variant');
+          });
+          card.classList.remove('border-light-outline-variant');
+          card.classList.add('border-light-primary');
+        });
+      });
+
+      const catChips = document.querySelectorAll('.cat-chip');
+      catChips.forEach((chip) => {
+        chip.addEventListener('click', () => {
+          catChips.forEach((c) => {
+            c.setAttribute('aria-pressed', 'false');
+            c.className = 'cat-chip shrink-0 inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-body-sm hover:bg-light-surface-container-low pop-btn-soft transition-all duration-state-change ease-state-change';
+          });
+          chip.setAttribute('aria-pressed', 'true');
+          chip.className = 'cat-chip shrink-0 inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container border border-light-secondary font-label text-body-sm pop-btn-yellow transition-all duration-state-change ease-state-change';
+        });
+      });
+
+      const saveBtn = document.getElementById('save-look-btn');
+      const saveText = document.getElementById('save-look-text');
+      const saveIcon = document.getElementById('save-look-icon');
+      let saved = false;
+      saveBtn.addEventListener('click', () => {
+        saved = !saved;
+        saveText.textContent = saved ? '已鎖死這套' : '鎖死這套';
+        saveIcon.textContent = saved ? 'bookmark_added' : 'auto_awesome';
+      });
+
+      const shuffleBtn = document.getElementById('shuffle-look-btn');
+      const lookCode = document.getElementById('look-code');
+      let lookNum = 4;
+      shuffleBtn.addEventListener('click', () => {
+        lookNum = (lookNum % 12) + 1;
+        lookCode.textContent = `OOTD #${String(lookNum).padStart(2, '0')}`;
+      });
+
+      openSheetBtn.addEventListener('click', () => sheet.classList.remove('hidden'));
+      closeSheetBtn.addEventListener('click', () => sheet.classList.add('hidden'));
+      heightRange.addEventListener('input', (e) => {
+        sheetHeightVal.textContent = `${e.target.value} cm`;
+      });
+      weightRange.addEventListener('input', (e) => {
+        sheetWeightVal.textContent = `${e.target.value} kg`;
+      });
+      shapeBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          currentShape = btn.getAttribute('data-shape');
+          bodyTipBox.textContent = btn.getAttribute('data-tip');
+          shapeBtns.forEach((b) => {
+            b.className = 'shape-btn inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-label text-body-sm pop-btn-soft';
+          });
+          btn.className = 'shape-btn inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container border border-light-secondary font-label text-body-sm pop-btn-yellow';
+        });
+      });
+      fitBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          currentFit = btn.getAttribute('data-fit');
+          fitBtns.forEach((b) => {
+            b.className = 'fit-btn px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-label text-body-sm pop-btn-soft';
+          });
+          btn.className = 'fit-btn px-gutter-md py-gutter-sm rounded-full bg-light-secondary-container text-light-on-secondary-container border border-light-secondary font-label text-body-sm pop-btn-yellow';
+        });
+      });
+      const duoSelfBadge = document.getElementById('duo-self-badge');
+      applySheetBtn.addEventListener('click', () => {
+        const h = heightRange.value;
+        const w = weightRange.value;
+        profileLabel.textContent = `${currentShape}身形・${h}cm`;
+        modelBadge.textContent = `${h} cm・${w}kg・${currentShape}`;
+        if (duoSelfBadge) duoSelfBadge.textContent = `你・${h}cm`;
+        sheet.classList.add('hidden');
+      });
+
+      const modeSoloBtn = document.getElementById('mode-solo-btn');
+      const modeDuoBtn = document.getElementById('mode-duo-btn');
+      const stageSoloView = document.getElementById('stage-solo-view');
+      const stageDuoView = document.getElementById('stage-duo-view');
+      const duoPartnerBtn = document.getElementById('duo-partner-btn');
+      const duoPartnerBtnText = document.getElementById('duo-partner-btn-text');
+      const duoPartnerImg = document.getElementById('duo-partner-img');
+      const duoPartnerBadge = document.getElementById('duo-partner-badge');
+
+      const partners = [
+        { role: '另一半', height: 176, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCWJObrYlDxi7q_zFUx0pAgHFeuYTUbRn_1MceA9wBTJczC66FkMQ29zw0Ms5x6n2O6ytUWvb-6KCXZuPcMUvsrAK2w2SZBO9SRxmzD_2Xq-IIxsRnuIREhlSHjCy2fMljtA9WJ6SpO2gGgG2HVS6brjlUGXPgJbHR5uXEG68kLPEDR4WDjaytxqpP2GhWc1IzhiGBCWP58rlQoBxhCycZ5G4hJawRo2yUhCvbozWzabar_k-HlAqU-7VMY1g' },
+        { role: '閨蜜', height: 160, img: 'https://lh3.googleusercontent.com/aida/ALJJyrB8g9jsei_kGR1Vc9Z0QHYJYk1upy1Z4qrTIEihrqF3kB4e18Y2hLv-8og7BlQ03fwSDMTCie8BjdvEqr_92DQtf37470_Xw_KyRId_sf4NwXJnEHuqzAfhWFMSMea0AKvz2ffy56Wl3sKBmZx4dONFyL6J10l8530MuPu37iVMp6FTv0bFO18597-mArrhNYTbILAaYlnVc82vFBSPNWx1d6oY37gugL0M5d0qyPsHOk2jZpgNqDPAgX_57w' },
+        { role: '家人', height: 170, img: 'https://lh3.googleusercontent.com/aida/ALJJyrCWJObrYlDxi7q_zFUx0pAgHFeuYTUbRn_1MceA9wBTJczC66FkMQ29zw0Ms5x6n2O6ytUWvb-6KCXZuPcMUvsrAK2w2SZBO9SRxmzD_2Xq-IIxsRnuIREhlSHjCy2fMljtA9WJ6SpO2gGgG2HVS6brjlUGXPgJbHR5uXEG68kLPEDR4WDjaytxqpP2GhWc1IzhiGBCWP58rlQoBxhCycZ5G4hJawRo2yUhCvbozWzabar_k-HlAqU-7VMY1g' }
+      ];
+      let partnerIdx = 0;
+
+      function setTryonMode(isDuo) {
+        modeSoloBtn.setAttribute('aria-pressed', isDuo ? 'false' : 'true');
+        modeDuoBtn.setAttribute('aria-pressed', isDuo ? 'true' : 'false');
+        modeSoloBtn.className = isDuo
+          ? 'px-gutter-sm py-0.5 rounded-full text-light-on-surface-variant font-label text-mono-sm transition-colors duration-state-change ease-state-change'
+          : 'px-gutter-sm py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-mono-sm transition-colors duration-state-change ease-state-change';
+        modeDuoBtn.className = isDuo
+          ? 'px-gutter-sm py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-mono-sm transition-colors duration-state-change ease-state-change'
+          : 'px-gutter-sm py-0.5 rounded-full text-light-on-surface-variant font-label text-mono-sm transition-colors duration-state-change ease-state-change';
+
+        if (isDuo) {
+          stageSoloView.classList.add('hidden');
+          stageDuoView.classList.remove('hidden');
+          openSheetBtn.classList.add('hidden');
+          duoPartnerBtn.classList.remove('hidden');
+        } else {
+          stageDuoView.classList.add('hidden');
+          stageSoloView.classList.remove('hidden');
+          duoPartnerBtn.classList.add('hidden');
+          openSheetBtn.classList.remove('hidden');
+        }
+      }
+
+      modeSoloBtn.addEventListener('click', () => setTryonMode(false));
+      modeDuoBtn.addEventListener('click', () => setTryonMode(true));
+
+      duoPartnerBtn.addEventListener('click', () => {
+        partnerIdx = (partnerIdx + 1) % partners.length;
+        const pt = partners[partnerIdx];
+        duoPartnerImg.src = pt.img;
+        duoPartnerBadge.textContent = `${pt.role}・${pt.height}cm`;
+        duoPartnerBtnText.textContent = `換夥伴：${pt.role}`;
+      });
+    })();
+  </script>
+
+
+</body></html>
