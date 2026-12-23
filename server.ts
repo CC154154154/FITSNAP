@@ -307,7 +307,7 @@ ${wardrobeLines}
   });
 
   const isProduction = process.env.NODE_ENV === 'production';
-  const distDir = path.resolve(__dirname, 'dist');
+  const publicDir = path.resolve(__dirname, 'public');
 
   if (!isProduction) {
     const { createServer: createViteServer } = await import('vite');
@@ -316,10 +316,10 @@ ${wardrobeLines}
       appType: 'spa',
     });
     app.use(vite.middlewares);
-  } else if (fs.existsSync(distDir)) {
-    app.use(express.static(distDir));
+  } else if (fs.existsSync(publicDir)) {
+    app.use(express.static(publicDir));
     app.get('*', (_req, res) => {
-      res.sendFile(path.join(distDir, 'index.html'));
+      res.sendFile(path.join(publicDir, 'index.html'));
     });
   }
 

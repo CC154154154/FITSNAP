@@ -12,7 +12,7 @@
     "start": "tsx server.ts",
     "build": "vite build",
     "preview": "vite preview",
-    "clean": "rm -rf dist server.js",
+    "clean": "node -e \"import('node:fs').then(fs => fs.rmSync('public', { recursive: true, force: true }))\"",
     "lint": "tsc --noEmit"
   },
   "dependencies": {
